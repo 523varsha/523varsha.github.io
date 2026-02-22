@@ -1,53 +1,176 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Erla Varsha | Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Erla Varsha | Software Developer</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', sans-serif;
+            background: #f4f7fa;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+        }
+
+        header p {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+
+        .contact-top {
+            margin-top: 15px;
+            font-size: 15px;
+        }
+
+        .contact-top a {
+            color: #ffd700;
+            text-decoration: none;
+            margin: 0 8px;
+            font-weight: 500;
+        }
+
+        .contact-top a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 0;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background: #2a5298;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #1e3c72;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #1e3c72;
+            color: white;
+            margin-top: 40px;
+        }
+    </style>
 </head>
 
 <body>
 
+<header>
     <h1>Erla Varsha</h1>
-    <p><b>Computer Science Engineering Student</b></p>
+    <p>Computer Science Engineering Student </p>
 
-    <p>
-        <b>Email:</b> varshaerla384@gmail.com <br>
-        <b>LinkedIn:</b> linkedin.com/in/erla-varsha-200017377 <br>
-        <b>GitHub:</b> github.com/523varsha
-    </p>
+    <div class="contact-top">
+        📧 <a href="mailto:varshaerla384@gmail.com">Email</a> |
+        🔗 <a href="https://linkedin.com/in/erla-varsha-200017377" target="_blank">LinkedIn</a> |
+        💻 <a href="https://github.com/523varsha" target="_blank">GitHub</a>
+    </div>
+</header>
 
-    <h2>About Me</h2>
-    <p>
-        Motivated Computer Science student with strong skills in Java, Python, SQL,
-        and Web Development. Passionate about building real-world applications using
-        AI and full-stack technologies. Quick learner with strong problem-solving ability.
-    </p>
+<div class="container">
 
-    <h2>Education</h2>
-    <p>
-        <b>B.Tech – Computer Science Engineering</b><br>
-        CMR Institute of Technology (2023 – 2027)<br>
-        CGPA: 8.01 / 10
-    </p>
+    <div class="card">
+        <h2>Profile Summary</h2>
+        <p>
+            Passionate Computer Science Engineering student with strong foundations
+            in Java, Python, SQL, and Web Development. Skilled in building AI-driven
+            and full-stack applications with real-world impact. Strong analytical
+            and problem-solving abilities.
+        </p>
+    </div>
 
-    <h2>Technical Skills</h2>
-    <ul>
-        <li>Languages: C, Java, Python</li>
-        <li>Web: HTML, CSS, JavaScript, React</li>
-        <li>Frameworks: Flask, Django</li>
-        <li>Database: SQL</li>
-        <li>Tools: Git, GitHub</li>
-    </ul>
+    <div class="card">
+        <h2>Education</h2>
+        <p>
+            <b>B.Tech – Computer Science Engineering</b><br>
+            CMR Institute of Technology (2023 – 2027)<br>
+            CGPA: 8.01 / 10
+        </p>
+    </div>
 
-    <h2>Projects</h2>
-    <p><b>AI Crop Advisor</b> — ML-based system recommending crops using soil and weather data.</p>
-    <p><b>Piezoelectric Shoe</b> — Converts walking energy into electrical power.</p>
+    <div class="card">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><b>Programming:</b> C, Java, Python</li>
+            <li><b>Web Technologies:</b> HTML, CSS, JavaScript, React</li>
+            <li><b>Frameworks:</b> Flask, Django</li>
+            <li><b>Database:</b> SQL</li>
+            <li><b>Tools:</b> Git, GitHub</li>
+        </ul>
+    </div>
 
-    <h2>Certifications</h2>
-    <ul>
-        <li>Python Programming — Infosys Springboard</li>
-        <li>AI & Sustainability — IBM SkillsBuild</li>
-        <li>AWS Cloud Foundations</li>
-    </ul>
+    <div class="card">
+        <h2>Projects</h2>
+        <p><b>AI Crop Advisor</b> – ML-based crop recommendation system using soil & weather data.</p>
+        <p><b>Piezoelectric Shoe</b> – Energy-harvesting system converting walking motion into power.</p>
+    </div>
+
+    <div class="card">
+        <h2>Certifications</h2>
+        <ul>
+            <li>Python Programming – Infosys Springboard</li>
+            <li>AI & Sustainability – IBM SkillsBuild</li>
+            <li>AWS Cloud Foundations</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Resume</h2>
+        <a href="#" class="btn">Download Resume</a>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 Erla Varsha | Open to Internship & Fresher Opportunities
+</footer>
 
 </body>
 </html>
